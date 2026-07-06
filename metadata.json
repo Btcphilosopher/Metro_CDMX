@@ -1,0 +1,6 @@
+{
+  "name": "Metro CDMX",
+  "description": "A modern, multilingual passenger information and journey planning app for Mexico City's public transport network.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
